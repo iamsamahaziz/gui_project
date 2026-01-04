@@ -2,6 +2,11 @@
 
 > Application éducative pour l'analyse et la visualisation des structures de données et algorithmes de tri
 
+[![Language: C](https://img.shields.io/badge/Language-C-blue.svg)](https://en.wikipedia.org/wiki/C_(programming_language))
+[![Language: Python](https://img.shields.io/badge/Language-Python-yellow.svg)](https://www.python.org/)
+[![GUI: GTK+](https://img.shields.io/badge/GUI-GTK%2B%203-green.svg)](https://www.gtk.org/)
+[![GUI: PyQt6](https://img.shields.io/badge/GUI-PyQt6-brightgreen.svg)](https://www.riverbankcomputing.com/software/pyqt/)
+
 ## 🎯 À Propos
 
 Application éducative développée en **deux versions** (C/GTK et Python/PyQt6) pour l'étude des structures de données et algorithmes fondamentaux :
@@ -105,5 +110,8 @@ Projet éducatif - Utilisation libre pour l'enseignement et l'apprentissage.
 
 ---
 
+<div align="center">
 
 Made with ❤️ for Computer Science Education
+
+</div>
